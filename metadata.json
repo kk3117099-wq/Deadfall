@@ -1,0 +1,6 @@
+{
+  "name": "Deadfall",
+  "description": "A first-person 3D zombie survival shooter set in a fog-bound quarantine courtyard with escalating waves, three tactical weapons, headshot crits, and explosive barrels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
